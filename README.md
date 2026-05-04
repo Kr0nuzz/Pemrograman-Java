@@ -41,7 +41,7 @@ Setiap folder berisi source code Java yang mencakup:
 ## 📂 Struktur Repository
 
 ```bash
-Pemrograman1-Java/
+Pemrograman-Java/
 │
 ├── P01_MuhamadAndreansyah/
 ├── P02_MuhamadAndreansyah/
