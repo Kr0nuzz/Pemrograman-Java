@@ -1,6 +1,6 @@
-# Pemrograman1-Java
+# Pemrograman-Java
 
-Repository ini berisi kumpulan tugas praktikum mata kuliah **Pemrograman 1 (Java)** milik **Muhamad Andreansyah**, yang disusun berdasarkan pertemuan atau modul pembelajaran selama perkuliahan.
+Repository ini berisi kumpulan tugas praktikum mata kuliah **Pemrograman (Java)** milik **Muhamad Andreansyah**, yang disusun berdasarkan pertemuan atau modul pembelajaran selama perkuliahan.
 
 ## 📚 Deskripsi Repository
 
